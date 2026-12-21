@@ -8,9 +8,8 @@ from sklearn.metrics.pairwise import cosine_similarity
 HERE = Path(__file__).parent
 
 # ============ 1. DATA: MovieLens — 100,000 real movie ratings (1 to 5 stars) ============
-URL = "https://files.grouplens.org/datasets/movielens/ml-latest-small.zip"
-raw = urllib.request.urlopen(URL).read()                       # download the zip file (~1 MB) into memory
-with zipfile.ZipFile(io.BytesIO(raw)) as z:                    # open the zip without saving it
+ZIP = HERE / "ml-latest-small.zip"
+with zipfile.ZipFile(ZIP) as z:                    # open the zip without saving it
     ratings = pd.read_csv(z.open("ml-latest-small/ratings.csv"))
     movies = pd.read_csv(z.open("ml-latest-small/movies.csv"))
 print(f"{len(ratings):,} ratings | {ratings['userId'].nunique()} users | {ratings['movieId'].nunique():,} movies\n")
