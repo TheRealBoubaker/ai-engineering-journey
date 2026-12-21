@@ -1,0 +1,19 @@
+{
+  "model": "LogisticRegression pipeline",
+  "trained_on": "2026-12-21 23:17",
+  "test_accuracy": 1.0,
+  "features": [
+    "bill_length_mm",
+    "bill_depth_mm",
+    "flipper_length_mm",
+    "body_mass_g",
+    "island",
+    "sex"
+  ],
+  "classes": [
+    "Adelie",
+    "Chinstrap",
+    "Gentoo"
+  ],
+  "sklearn_version": "1.10.0"
+}
